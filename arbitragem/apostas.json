@@ -8,7 +8,7 @@
    "data_hora": "2026-12-02T17:15:00",
    "tipo": "via-2",
    "comparador": "comparador_prediction",
-   "status": "pendente",
+   "status": "concluida",
    "obs": "",
    "pct": 2.3,
    "stake": 1000,
@@ -18,7 +18,7 @@
    "rid": "d4a5482e6630",
    "casa": "prediction market",
    "tipo_calculo": "via-2",
-   "vencedora": null,
+   "vencedora": "1",
    "pernas": [
     {
      "posicao": "1",
@@ -61,11 +61,12 @@
    "lucro": 0.0,
    "lucro_pct": 0.0,
    "moeda": "BRL",
-   "lucro_real": null,
+   "lucro_real": 58.78,
    "id": "20261201204634-06c666",
    "criado": "2026-12-01T20:46:34",
-   "atualizado": "2026-12-01T20:47:00"
+   "atualizado": "2026-12-01T20:47:02",
+   "resolvida_em": "2026-12-01T20:47:02"
   }
  ],
- "atualizado": "2026-12-01T20:47:00"
+ "atualizado": "2026-12-01T20:47:02"
 }
