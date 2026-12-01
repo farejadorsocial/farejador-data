@@ -1,4 +1,62 @@
 {
- "apostas": [],
- "atualizado": "2026-12-01T18:17:24"
+ "apostas": [
+  {
+   "evento": "Newcastle United FC - Manchester United FC",
+   "competicao": "Inglaterra - Premier League",
+   "mercado": "1x2",
+   "linha": "",
+   "data_hora": "2026-12-02T17:15:00-03:00",
+   "tipo": "via-2",
+   "comparador": "comparador_prediction",
+   "status": "pendente",
+   "pct": 2.3,
+   "stake": 1000,
+   "comissao": 0.05,
+   "cotacao": 5.33,
+   "foco": null,
+   "rid": "d4a5482e6630",
+   "casa": "prediction market",
+   "tipo_calculo": "via-2",
+   "pernas": [
+    {
+     "posicao": "1",
+     "site": "sportbet",
+     "selecao": "Home",
+     "odd": 2.55,
+     "lado": "back",
+     "aposta": 392.16,
+     "moeda": "BRL",
+     "comissao": false,
+     "url": "https://sportbet.one/sports/soccer/england/premier-league",
+     "retorno": 1000.01,
+     "custo": 392.16,
+     "valor_comissao": 0.0,
+     "lucro_se_ganhar": 23.05
+    },
+    {
+     "posicao": "2",
+     "site": "sxbet",
+     "selecao": "No Newcastle United",
+     "odd": 1.71,
+     "lado": "back",
+     "aposta": 584.8,
+     "moeda": "BRL",
+     "comissao": false,
+     "url": "https://sx.bet",
+     "retorno": 1000.01,
+     "custo": 584.8,
+     "valor_comissao": 0.0,
+     "lucro_se_ganhar": 23.05
+    }
+   ],
+   "total": 976.96,
+   "lucro": 23.05,
+   "lucro_pct": 2.36,
+   "moeda": "BRL",
+   "id": "20261201183831-a8afcd",
+   "criado": "2026-12-01T18:38:31",
+   "atualizado": "2026-12-01T18:38:31"
+  }
+ ],
+ "atualizado": "2026-12-01T18:38:31"
 }
