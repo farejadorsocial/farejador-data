@@ -29,12 +29,12 @@
      "moeda": "BRL",
      "comissao": false,
      "url": "https://sportbet.one/sports/soccer/england/premier-league",
-     "cashback": 0.0,
-     "cashback_limite": 0.0,
+     "cashback": 0,
+     "cashback_limite": 0,
      "retorno": 1000.01,
      "custo": 392.16,
-     "valor_comissao": 0.0,
-     "valor_cashback": 0.0,
+     "valor_comissao": 0,
+     "valor_cashback": 0,
      "lucro_se_ganhar": 23.05
     },
     {
@@ -47,12 +47,12 @@
      "moeda": "BRL",
      "comissao": false,
      "url": "https://sx.bet",
-     "cashback": 0.0,
-     "cashback_limite": 0.0,
+     "cashback": 0,
+     "cashback_limite": 0,
      "retorno": 1000.01,
      "custo": 584.8,
-     "valor_comissao": 0.0,
-     "valor_cashback": 0.0,
+     "valor_comissao": 0,
+     "valor_cashback": 0,
      "lucro_se_ganhar": 23.05
     }
    ],
@@ -94,12 +94,12 @@
      "moeda": "BRL",
      "comissao": false,
      "url": "https://aagsystems.site/jogos?status=prematch&q=Brasileir%C3%A3o+S%C3%A9rie+A",
-     "cashback": 0.0,
-     "cashback_limite": 0.0,
-     "retorno": 1000.0,
+     "cashback": 0,
+     "cashback_limite": 0,
+     "retorno": 1000,
      "custo": 684.93,
-     "valor_comissao": 0.0,
-     "valor_cashback": 0.0,
+     "valor_comissao": 0,
+     "valor_cashback": 0,
      "lucro_se_ganhar": 5.47
     },
     {
@@ -112,12 +112,12 @@
      "moeda": "BRL",
      "comissao": false,
      "url": "https://sx.bet",
-     "cashback": 0.0,
-     "cashback_limite": 0.0,
+     "cashback": 0,
+     "cashback_limite": 0,
      "retorno": 1000.01,
      "custo": 309.6,
-     "valor_comissao": 0.0,
-     "valor_cashback": 0.0,
+     "valor_comissao": 0,
+     "valor_cashback": 0,
      "lucro_se_ganhar": 5.48
     }
    ],
@@ -129,7 +129,14 @@
    "id": "20261202005853-bd24cc",
    "criado": "2026-12-02T00:58:53",
    "atualizado": "2026-12-02T00:58:53"
-  },
+  }
+ ],
+ "atualizado": "2026-12-04T01:03:50",
+ "excluidas": [
+  "20261201204634-06c666",
+  "20261202005918-a946f1"
+ ],
+ "lixeira": [
   {
    "evento": "EC Bahia BA - Atlético Mineiro MG",
    "competicao": "Brasil - Brasileirão Serie A",
@@ -159,12 +166,12 @@
      "moeda": "BRL",
      "comissao": false,
      "url": "https://aagsystems.site/jogos?status=prematch&q=Brasileir%C3%A3o+S%C3%A9rie+A",
-     "cashback": 0.0,
-     "cashback_limite": 0.0,
+     "cashback": 0,
+     "cashback_limite": 0,
      "retorno": 999.99,
      "custo": 255.1,
-     "valor_comissao": 0.0,
-     "valor_cashback": 0.0,
+     "valor_comissao": 0,
+     "valor_cashback": 0,
      "lucro_se_ganhar": -1.38
     },
     {
@@ -177,12 +184,12 @@
      "moeda": "BRL",
      "comissao": false,
      "url": "https://sx.bet",
-     "cashback": 0.0,
-     "cashback_limite": 0.0,
-     "retorno": 1000.0,
+     "cashback": 0,
+     "cashback_limite": 0,
+     "retorno": 1000,
      "custo": 746.27,
-     "valor_comissao": 0.0,
-     "valor_cashback": 0.0,
+     "valor_comissao": 0,
+     "valor_cashback": 0,
      "lucro_se_ganhar": -1.37
     }
    ],
@@ -193,11 +200,8 @@
    "lucro_real": null,
    "id": "20261202005918-a946f1",
    "criado": "2026-12-02T00:59:18",
-   "atualizado": "2026-12-02T00:59:18"
+   "atualizado": "2026-12-02T00:59:18",
+   "removida_em": "2026-12-03T22:03:50"
   }
- ],
- "atualizado": "2026-12-02T00:59:18",
- "excluidas": [
-  "20261201204634-06c666"
  ]
 }
