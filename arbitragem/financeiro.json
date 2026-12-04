@@ -1,11 +1,11 @@
 {
- "atualizado": "2026-12-01T21:10:01",
+ "atualizado": "2026-12-04T01:05:12",
  "contas": [
   {
    "nome": "chutedasorte",
    "tipo": "casa",
    "moeda": "BRL",
-   "saldo": 100.0,
+   "saldo": 0,
    "site": "br-chutedasorte",
    "url": "https://br-chutedasorte.win/",
    "obs": "",
@@ -13,19 +13,25 @@
    "historico": [
     {
      "quando": "2026-12-01T21:09:23",
-     "saldo": 0.0,
+     "saldo": 0,
      "nota": "conta criada"
     },
     {
      "quando": "2026-12-01T21:10:01",
-     "saldo": 100.0,
-     "anterior": 0.0,
+     "saldo": 100,
+     "anterior": 0,
+     "nota": ""
+    },
+    {
+     "quando": "2026-12-03T22:05:12",
+     "saldo": 0,
+     "anterior": 100,
      "nota": ""
     }
    ],
    "id": "3270201d12",
    "criado": "2026-12-01T21:09:23",
-   "atualizado": "2026-12-01T21:10:01"
+   "atualizado": "2026-12-03T22:05:12"
   }
  ]
 }
