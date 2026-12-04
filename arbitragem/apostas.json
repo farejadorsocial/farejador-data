@@ -1,71 +1,6 @@
 {
  "apostas": [
   {
-   "evento": "Newcastle United FC - Manchester United FC",
-   "competicao": "Inglaterra - Premier League",
-   "mercado": "1x2",
-   "linha": "",
-   "data_hora": "2026-12-02T17:15:00-03:00",
-   "tipo": "via-2",
-   "comparador": "comparador_prediction",
-   "status": "pendente",
-   "pct": 2.3,
-   "stake": 1000,
-   "comissao": 0.05,
-   "cotacao": 5.33,
-   "foco": null,
-   "rid": "d4a5482e6630",
-   "casa": "prediction market",
-   "tipo_calculo": "via-2",
-   "vencedora": null,
-   "pernas": [
-    {
-     "posicao": "1",
-     "site": "sportbet",
-     "selecao": "Home",
-     "odd": 2.55,
-     "lado": "back",
-     "aposta": 392.16,
-     "moeda": "BRL",
-     "comissao": false,
-     "url": "https://sportbet.one/sports/soccer/england/premier-league",
-     "cashback": 0,
-     "cashback_limite": 0,
-     "retorno": 1000.01,
-     "custo": 392.16,
-     "valor_comissao": 0,
-     "valor_cashback": 0,
-     "lucro_se_ganhar": 23.05
-    },
-    {
-     "posicao": "2",
-     "site": "sxbet",
-     "selecao": "No Newcastle United",
-     "odd": 1.71,
-     "lado": "back",
-     "aposta": 584.8,
-     "moeda": "BRL",
-     "comissao": false,
-     "url": "https://sx.bet",
-     "cashback": 0,
-     "cashback_limite": 0,
-     "retorno": 1000.01,
-     "custo": 584.8,
-     "valor_comissao": 0,
-     "valor_cashback": 0,
-     "lucro_se_ganhar": 23.05
-    }
-   ],
-   "total": 976.96,
-   "lucro": 23.05,
-   "lucro_pct": 2.36,
-   "moeda": "BRL",
-   "lucro_real": null,
-   "id": "20261202004335-e4a6b7",
-   "criado": "2026-12-02T00:43:35",
-   "atualizado": "2026-12-02T00:43:35"
-  },
-  {
    "evento": "Athletico PR - Sao Paulo FC",
    "competicao": "Brasil - Brasileirão Serie A",
    "mercado": "1x2",
@@ -131,10 +66,11 @@
    "atualizado": "2026-12-02T00:58:53"
   }
  ],
- "atualizado": "2026-12-04T01:03:50",
+ "atualizado": "2026-12-04T01:03:54",
  "excluidas": [
   "20261201204634-06c666",
-  "20261202005918-a946f1"
+  "20261202005918-a946f1",
+  "20261202004335-e4a6b7"
  ],
  "lixeira": [
   {
@@ -202,6 +138,72 @@
    "criado": "2026-12-02T00:59:18",
    "atualizado": "2026-12-02T00:59:18",
    "removida_em": "2026-12-03T22:03:50"
+  },
+  {
+   "evento": "Newcastle United FC - Manchester United FC",
+   "competicao": "Inglaterra - Premier League",
+   "mercado": "1x2",
+   "linha": "",
+   "data_hora": "2026-12-02T17:15:00-03:00",
+   "tipo": "via-2",
+   "comparador": "comparador_prediction",
+   "status": "pendente",
+   "pct": 2.3,
+   "stake": 1000,
+   "comissao": 0.05,
+   "cotacao": 5.33,
+   "foco": null,
+   "rid": "d4a5482e6630",
+   "casa": "prediction market",
+   "tipo_calculo": "via-2",
+   "vencedora": null,
+   "pernas": [
+    {
+     "posicao": "1",
+     "site": "sportbet",
+     "selecao": "Home",
+     "odd": 2.55,
+     "lado": "back",
+     "aposta": 392.16,
+     "moeda": "BRL",
+     "comissao": false,
+     "url": "https://sportbet.one/sports/soccer/england/premier-league",
+     "cashback": 0,
+     "cashback_limite": 0,
+     "retorno": 1000.01,
+     "custo": 392.16,
+     "valor_comissao": 0,
+     "valor_cashback": 0,
+     "lucro_se_ganhar": 23.05
+    },
+    {
+     "posicao": "2",
+     "site": "sxbet",
+     "selecao": "No Newcastle United",
+     "odd": 1.71,
+     "lado": "back",
+     "aposta": 584.8,
+     "moeda": "BRL",
+     "comissao": false,
+     "url": "https://sx.bet",
+     "cashback": 0,
+     "cashback_limite": 0,
+     "retorno": 1000.01,
+     "custo": 584.8,
+     "valor_comissao": 0,
+     "valor_cashback": 0,
+     "lucro_se_ganhar": 23.05
+    }
+   ],
+   "total": 976.96,
+   "lucro": 23.05,
+   "lucro_pct": 2.36,
+   "moeda": "BRL",
+   "lucro_real": null,
+   "id": "20261202004335-e4a6b7",
+   "criado": "2026-12-02T00:43:35",
+   "atualizado": "2026-12-02T00:43:35",
+   "removida_em": "2026-12-03T22:03:54"
   }
  ]
 }
